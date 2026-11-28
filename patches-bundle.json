@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-11-28T10:06:41",
-  "description": "Adds a light glass bottom navigation bar, enabled by default with a Pro Setting toggle.",
-  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v1.8.0-zen.10/patches-1.8.0-zen.10.mpp",
+  "created_at": "2026-11-28T12:09:21",
+  "description": "Recording library redesign, optional avatar comet, sparkling hidden-message search, and pulsing call logo.",
+  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v1.8.0-zen.11/patches-1.8.0-zen.11.mpp",
   "signature_download_url": "",
-  "version": "1.8.0-zen.10",
+  "version": "1.8.0-zen.11",
   "public_key": "p9q5jsP3HoGP2EnyGgzfUQR8ZHyxIziN5+mBjb2EweA="
 }
