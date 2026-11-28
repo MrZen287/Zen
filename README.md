@@ -1,3 +1,15 @@
+# Zensetting Patches
+
+A GPLv3 patch bundle for Zalo 26.11.01 ARM64, based on Nezumi v1.8.0 with selected patches from Zeldris v1.14.0.
+
+- [Zensetting Releases](https://github.com/MrZen287/zensetting-patches/releases)
+- [Nezumi source](https://github.com/Nezumi-2711/morphe-patches/tree/v1.8.0)
+- [Zeldris source](https://github.com/zeldrisho/morphe-patches/tree/v1.14.0)
+
+For this private repository, download the MPP from the release and open it in Morphe Manager if GitHub source authentication is unavailable.
+
+## Upstream Nezumi documentation
+
 # Nezumi Patches
 
 Community patches for Zalo, compatible with Morphe.
