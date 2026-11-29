@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-29T03:10:05",
-  "description": "Inline recording playback with a smooth waveform. Test release.",
+  "description": "Zen 19 official stable release. Inline recording playback with a smooth waveform.",
   "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v1.8.0-zen.19/patches-1.8.0-zen.19-signed.mpp",
   "signature_download_url": "",
   "version": "1.8.0-zen.19",
