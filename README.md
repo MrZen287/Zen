@@ -6,14 +6,13 @@
 - [Tải Zen 2.0.2 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.2/patches-2.0.2.mpp)
 - [Danh sách bản vá và tùy chọn](patches-list.json)
 
-## Mới trong 2.0.2
+## Mới trong 2.0.3
 
 Hỗ trợ Zalo **26.11.01** trên Android ARM64.
 
-- Ghim tab **Tất cả** màu xanh Zalo. Hội thoại trong tab này có màu của nhóm tương ứng. **Ưu tiên** và **Khác** nằm sau các tab tùy chỉnh.
-- Huy hiệu đỏ hiển thị số tin chưa đọc trên từng tab. **Tất cả** cộng số tin từ các tab và dùng huy hiệu cùng kích thước.
-- Nhấn giữ tab để mở **Tuỳ chọn**, đổi tên, kéo tay nắm **☰** để sắp xếp hoặc nhấn giữ một dòng để chọn xóa nhiều tab.
-- Bấm một tab để hiện sao vàng trong 3 giây.
+- Thanh tab bo tròn hơn, có lớp kính bóng và viền sáng theo màu từng tab. Tab **Tất cả** dùng kính xanh Zalo.
+- Danh sách tab trong **Tuỳ chọn** dùng cùng hiệu ứng kính.
+- Điều chỉnh lớp hiển thị thanh tab để tránh dòng hội thoại đầu che mép dưới.
 
 ## So sánh tính năng
 
