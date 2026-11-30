@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-11-30T03:04:10",
-  "description": "Zen 28: recording direction badges and standalone recording settings.",
-  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v1.8.0-zen.28/patches-1.8.0-zen.28.mpp",
+  "created_at": "2026-11-30T04:10:19",
+  "description": "Zen 31: Định dạng chữ, Kính lỏng, đổi biểu tượng Zalo và bản ghi lưu riêng.",
+  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v1.8.0-zen.31/patches-1.8.0-zen.31.mpp",
   "signature_download_url": "",
-  "version": "1.8.0-zen.28",
+  "version": "1.8.0-zen.31",
   "public_key": "p9q5jsP3HoGP2EnyGgzfUQR8ZHyxIziN5+mBjb2EweA="
 }
