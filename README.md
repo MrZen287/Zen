@@ -1,25 +1,26 @@
 # Zen Patches cho Zalo
 
-**Zen 2.0.5** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
+**Zen 2.0.6** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
 
 - [Thêm nguồn Zen vào Morphe](https://morphe.software/add-source?github=MrZen287/zensetting-patches)
-- [Tải Zen 2.0.5 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.5/patches-2.0.5.mpp)
+- [Tải Zen 2.0.6 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.6/patches-2.0.6.mpp)
 - [Danh sách bản vá và tùy chọn](patches-list.json)
 
-## Mới trong 2.0.5
+## Mới trong 2.0.6
 
 Hỗ trợ Zalo **26.11.01** trên Android ARM64.
 
-- **Chuyển sang tab…** nằm đầu menu nhấn giữ. Bảng thư mục bên phải trượt mở, các mục hiện lần lượt và đóng với hiệu ứng mờ dần.
-- Chạm ngoài bảng thư mục để quay lại menu nhấn giữ. Chạm ngoài lần nữa để về danh sách tin nhắn.
-- Ẩn tab **Khác**, mục chuyển sang **Khác** và nút lọc khi bật tab hội thoại tùy chọn. Các hội thoại vẫn xem được trong **Tất cả**.
-- Thanh tab và các bảng chọn dùng tông kính trầm hơn ở chế độ tối.
+- **Ghi âm cuộc gọi** có hai chế độ. Bật công tắc để tự ghi. Tắt công tắc để hiện nút tròn trên màn gọi. Bấm một lần để bắt đầu, bấm lần nữa để dừng. Sóng đỏ lan từ nút trong 3 giây khi bắt đầu ghi thành công.
+- Sửa lỗi văng khi đóng màn gọi sau khi ghi âm thủ công.
+- Màn Tin nhắn mặc định mở tab **Tất cả**. Thanh tab dùng giao diện kính của Zen 2.0.5.
+- Gộp hai công tắc **Ẩn tab Khám phá** trong Pro Setting thành một.
+- Ghim **Mời Zen một ly cà phê** dưới tiêu đề của Pro Setting và Cài đặt ghi âm.
 
 ## So sánh tính năng
 
-Bảng liệt kê đủ 46 bản vá Zen 2.0.5, gồm 45 bản vá bật mặc định và tùy chọn tạo bản Zalo thứ hai. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
+Bảng liệt kê đủ 46 bản vá Zen 2.0.6, gồm 45 bản vá bật mặc định và tùy chọn tạo bản Zalo thứ hai. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
 
-| Tính năng | Zen 2.0.5 | Nezumi | Zeldris | Mô tả trong Zen |
+| Tính năng | Zen 2.0.6 | Nezumi | Zeldris | Mô tả trong Zen |
 | --- | --- | --- | --- | --- |
 | Biểu tượng tìm kiếm lấp lánh | Bật | — | — | Đổi hiệu ứng kính lúp khi có tin nhắn ẩn. |
 | Bảng chọn cảm xúc | Bật | ✓ | ✓ | Mở rộng lựa chọn cảm xúc cho tin nhắn. |
@@ -28,7 +29,7 @@ Bảng liệt kê đủ 46 bản vá Zen 2.0.5, gồm 45 bản vá bật mặc �
 | Bỏ quyền mã quảng cáo | Bật | — | ✓ | Xóa quyền truy cập mã quảng cáo Android. |
 | Chặn quảng cáo | Bật | — | ✓ | Tắt các vị trí quảng cáo được bản vá hỗ trợ. |
 | Cửa sổ chat nổi | Bật | ✓ | — | Hiện cửa sổ chat nổi thay cho bong bóng Android. |
-| Ghi âm cuộc gọi | Bật | ✓ | — | Tự ghi âm cuộc gọi 1–1 và mở bản ghi từ hội thoại. |
+| Ghi âm cuộc gọi | Bật | ✓ | — | Ghi tự động hoặc dùng nút tròn để bắt đầu và dừng ghi thủ công. |
 | Giữ quyền mở media hết hạn | Bật | — | ✓ | Giữ khả năng mở ảnh và video còn lưu trên máy. |
 | Giữ tin nhắn đã thu hồi | Bật | ✓ | ✓ | Giữ bản tin nhắn đã nhận trên thiết bị khi người gửi thu hồi. |
 | Gửi ảnh chất lượng gốc | Bật | ✓ | Tương đương | Thêm tùy chọn gửi ảnh dưới dạng tệp gốc. |
