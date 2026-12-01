@@ -1,9 +1,9 @@
 # Zen Patches cho Zalo
 
-**Zen 2.0.11** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
+**Zen 2.0.12** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
 
 - [Thêm nguồn Zen vào Morphe](https://morphe.software/add-source?github=MrZen287/zensetting-patches)
-- [Tải Zen 2.0.11 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.11/patches-2.0.11.mpp)
+- [Tải Zen 2.0.12 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.12/patches-2.0.12.mpp)
 - [Danh sách bản vá và tùy chọn](patches-list.json)
 
 ## Mới trong 2.0.7 · Zalo Liquid Glass
@@ -19,9 +19,9 @@ Zalo Liquid Glass cho Zalo 26.11.01 trên Android ARM64.
 
 ## So sánh tính năng
 
-Bảng liệt kê đủ 46 bản vá Zen 2.0.11, gồm 45 bản vá bật mặc định và tùy chọn tạo bản Zalo thứ hai. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
+Bảng liệt kê đủ 46 bản vá Zen 2.0.12, gồm 45 bản vá bật mặc định và tùy chọn tạo bản Zalo thứ hai. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
 
-| Tính năng | Zen 2.0.11 | Nezumi | Zeldris | Mô tả trong Zen |
+| Tính năng | Zen 2.0.12 | Nezumi | Zeldris | Mô tả trong Zen |
 | --- | --- | --- | --- | --- |
 | Biểu tượng tìm kiếm lấp lánh | Bật | — | — | Đổi hiệu ứng kính lúp khi có tin nhắn ẩn. |
 | Bảng chọn cảm xúc | Bật | ✓ | ✓ | Mở rộng lựa chọn cảm xúc cho tin nhắn. |
@@ -68,4 +68,4 @@ Bảng liệt kê đủ 46 bản vá Zen 2.0.11, gồm 45 bản vá bật mặc 
 | Ẩn trạng thái đã nhận | Bật | ✓ | — | Thêm tùy chọn ẩn xác nhận đã nhận tin. |
 | Ẩn trạng thái đã xem | Bật | ✓ | Tương đương | Thêm tùy chọn ẩn xác nhận đã xem tin nhắn. |
 | Ẩn tài khoản OA | Bật | ✓ | — | Tùy chỉnh hiển thị hội thoại OA trong tab Tin nhắn. |
-| Ẩn zBusiness, zCloud và zStyle | Bật | — | — | Ẩn ba mục quảng bá trong tab Cá nhân và thêm lối vào Pro Setting. |
+| Ẩn zBusiness và zStyle | Bật | — | — | Ẩn zBusiness và zStyle trong tab Cá nhân và thêm lối vào Pro Setting. |
