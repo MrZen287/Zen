@@ -18,7 +18,7 @@ import app.template.extension.zalo.buglog.NezumiLog;
 import app.template.extension.zalo.ui.ZaloUi;
 
 public final class ZenUpdateNotice {
-    private static final String REPOSITORY = "MrZen287/zensetting-patches";
+    private static final String REPOSITORY = "MrZen287/Zen";
     private static final String METADATA = "https://raw.githubusercontent.com/" + REPOSITORY + "/main/patches-bundle.json";
 
     private ZenUpdateNotice() {}
