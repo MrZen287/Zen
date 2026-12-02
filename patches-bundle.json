@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T06:24:55",
-  "description": "Zen 2.0.36 · Sửa đọc tài nguyên màu trong Zen Setting.",
-  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.36/patches-2.0.36.mpp",
+  "created_at": "2026-12-02T06:41:37",
+  "description": "Zen 2.0.38 · Mặc định như 2.0.35, tắt Liquid Glass.",
+  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.38/patches-2.0.38.mpp",
   "signature_download_url": "",
-  "version": "2.0.36",
+  "version": "2.0.38",
   "public_key": "p9q5jsP3HoGP2EnyGgzfUQR8ZHyxIziN5+mBjb2EweA="
 }
