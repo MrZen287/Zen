@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-02T07:52:49",
-  "description": "Zen 2.0.39 · Chặn quảng cáo Zalo Video, tùy chọn @All và cập nhật cài đặt ghi âm.",
-  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.39/patches-2.0.39.mpp",
+  "created_at": "2026-12-02T08:09:18",
+  "description": "Zen 2.0.40 · Sửa hiển thị công tắc chặn @All.",
+  "download_url": "https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.40/patches-2.0.40.mpp",
   "signature_download_url": "",
-  "version": "2.0.39",
+  "version": "2.0.40",
   "public_key": "p9q5jsP3HoGP2EnyGgzfUQR8ZHyxIziN5+mBjb2EweA="
 }
