@@ -1,9 +1,9 @@
 # Zen Patches cho Zalo
 
-**Zen 2.0.30** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
+**Zen 2.0.31** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
 
 - [Thêm nguồn Zen vào Morphe](https://morphe.software/add-source?github=MrZen287/zensetting-patches)
-- [Tải Zen 2.0.30 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.30/patches-2.0.30.mpp)
+- [Tải Zen 2.0.31 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.31/patches-2.0.31.mpp)
 - [Danh sách bản vá và tùy chọn](patches-list.json)
 
 ## Mới trong 2.0.7 · Zalo Liquid Glass
@@ -19,12 +19,12 @@ Zalo Liquid Glass cho Zalo 26.11.01 trên Android ARM64.
 
 ## So sánh tính năng
 
-Bảng liệt kê đủ 48 bản vá Zen 2.0.30, gồm 47 bản vá bật mặc định và tùy chọn tạo bản Zalo thứ hai. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
+Bảng liệt kê đủ 48 bản vá Zen 2.0.31, gồm 47 bản vá bật mặc định và tùy chọn tạo bản Zalo thứ hai. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
 
-| Tính năng | Zen 2.0.30 | Nezumi | Zeldris | Mô tả trong Zen |
+| Tính năng | Zen 2.0.31 | Nezumi | Zeldris | Mô tả trong Zen |
 | --- | --- | --- | --- | --- |
 | Màn chat kính lỏng | ✓ | — | — | Áp kính cho đầu chat, ô soạn và màn tìm kiếm. Điều khiển trong Zen Setting → Liquid Glass. |
-| Lưới liên hệ đã tìm | Bật | — | — | Hiển thị tối đa 20 liên hệ đã tìm trong lưới 5 cột và 4 hàng. |
+| Lưới liên hệ đã tìm | Bật | — | — | Hiển thị tối đa 10 liên hệ đã tìm trong lưới 5 cột và 2 hàng. |
 | Biểu tượng tìm kiếm lấp lánh | Bật | — | — | Đổi hiệu ứng kính lúp khi có tin nhắn ẩn. |
 | Bảng chọn cảm xúc | Bật | ✓ | ✓ | Mở rộng lựa chọn cảm xúc cho tin nhắn. |
 | Bỏ giới hạn tin nhắn nhanh | Bật | ✓ | — | Bỏ giới hạn số lượng mẫu tin nhắn nhanh. |
@@ -45,7 +45,7 @@ Bảng liệt kê đủ 48 bản vá Zen 2.0.30, gồm 47 bản vá bật mặc 
 | Nền đen màn hình gọi | Bật | — | — | Thêm tùy chọn nền đen khi gọi ở chế độ tối. |
 | Sao lưu Drive qua microG | Bật | ✓ | Tương đương | Hỗ trợ đăng nhập và sao lưu Google Drive khi dùng microG. |
 | Tab hội thoại tùy chọn | Bật | — | — | Tạo tối đa 8 tab có màu và số tin chưa đọc, kéo thả để sắp xếp. |
-| Thanh điều hướng kính lỏng | Bật | ✓ | — | Thêm dock nổi và đầu màn Tin nhắn với avatar, tên hồ sơ, nút tìm kiếm gọn. Có thể bật, tắt và tùy chỉnh trong Pro Setting. |
+| Thanh điều hướng kính lỏng | Bật | ✓ | — | Thêm dock nổi, đầu màn Tin nhắn và chế độ Blur nhẹ mặc định. Có thể chọn Liquid Glass hoặc giao diện Zalo mặc định. Có thể bật, tắt và tùy chỉnh trong Pro Setting. |
 | Thông báo tin nhắn người lạ | Bật | — | ✓ | Cho phép nhận thông báo khi người lạ nhắn tin. |
 | Tùy chỉnh bảo vệ trò chuyện | Bật | ✓ | — | Thêm tùy chọn điều chỉnh giới hạn bảo vệ trong hội thoại. |
 | Tùy chỉnh âm báo | Bật | ✓ | Tương đương | Đổi âm báo tin nhắn và nhạc chuông cuộc gọi. |
