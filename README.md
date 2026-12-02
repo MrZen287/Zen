@@ -1,9 +1,9 @@
 # Zen Patches cho Zalo
 
-**Zen 2.0.38** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
+**Zen 2.0.39** hỗ trợ **Zalo 26.11.01** trên Android ARM64. Các bản vá được phát triển từ Nezumi và Zeldris, cùng các tính năng riêng của Zen.
 
 - [Thêm nguồn Zen vào Morphe](https://morphe.software/add-source?github=MrZen287/zensetting-patches)
-- [Tải Zen 2.0.38 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.38/patches-2.0.38-experimental-label.mpp)
+- [Tải Zen 2.0.39 (.mpp)](https://github.com/MrZen287/zensetting-patches/releases/download/v2.0.39/patches-2.0.39.mpp)
 - [Danh sách bản vá và tùy chọn](patches-list.json)
 
 ## Mới trong 2.0.7 · Zalo Liquid Glass
@@ -15,13 +15,12 @@ Zalo Liquid Glass cho Zalo 26.11.01 trên Android ARM64.
 - Giữ huy hiệu số tin chưa đọc, bỏ quầng đỏ. Ẩn huy hiệu N đỏ ở Khám phá.
 - Thanh soạn xếp theo thứ tự … → Aa → mic → ảnh, giữ kích thước gốc của mic.
 - Mặc định kính mới gồm độ mờ 8 dp, khúc xạ 24 dp, độ phủ sáng 80% và ánh cầu vồng 100%.
-- Mục mời cà phê đồng màu nền với phần cài đặt và có sao lấp lánh.
 
 ## So sánh tính năng
 
-Bảng liệt kê đủ 48 bản vá Zen 2.0.38, gồm 47 bản vá bật mặc định và tùy chọn tạo bản Zalo thứ hai. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
+Bảng đối chiếu các bản vá hỗ trợ Zalo 26.11.01. Hai cột đối chiếu chỉ tính các bản vá khai báo hỗ trợ Zalo 26.11.01 trong [Nezumi 1.9.0-dev.5](https://github.com/Nezumi-2711/morphe-patches/releases/tag/v1.9.0-dev.5) và [Zeldris 1.14.0](https://github.com/zeldrisho/morphe-patches/releases/tag/v1.14.0). **✓** là có bản vá cùng tên hoặc cùng nguồn. **Tương đương** là tính năng có phạm vi gần nhau. **—** là chưa thấy mục tương ứng trong danh sách đối chiếu.
 
-| Tính năng | Zen 2.0.38 | Nezumi | Zeldris | Mô tả trong Zen |
+| Tính năng | Zen 2.0.39 | Nezumi | Zeldris | Mô tả trong Zen |
 | --- | --- | --- | --- | --- |
 | Màn chat kính lỏng | ✓ | — | — | Áp kính cho đầu chat, ô soạn và màn tìm kiếm. Điều khiển trong Zen Setting → Liquid Glass. |
 | Lưới liên hệ đã tìm | Bật | — | — | Hiển thị tối đa 10 liên hệ đã tìm trong lưới 5 cột và 2 hàng. |
@@ -39,7 +38,6 @@ Bảng liệt kê đủ 48 bản vá Zen 2.0.38, gồm 47 bản vá bật mặc 
 | Lưu ảnh và video | Bật | ✓ | — | Thêm tùy chọn lưu ảnh và video từ các màn hình được hỗ trợ. |
 | Lọc thông báo khuyến mãi | Bật | — | ✓ | Ẩn các thông báo quảng bá được nhận diện. |
 | Menu hội thoại kính lỏng | Bật | — | — | Làm mờ nền menu khi nhấn giữ một hội thoại. Dùng cùng công tắc Kính lỏng trong Pro Setting. |
-| Mời Zen một ly cà phê | Bật | — | — | Thêm mã QR ủng hộ vào Pro Setting. |
 | Mở liên kết bằng trình duyệt ngoài | Bật | ✓ | — | Mở liên kết trong trình duyệt của thiết bị. |
 | Nhật ký lỗi Zen | Bật | ✓ | — | Ghi lỗi và cho phép xuất nhật ký trong Pro Setting. |
 | Nền đen màn hình gọi | Bật | — | — | Thêm tùy chọn nền đen khi gọi ở chế độ tối. |
@@ -71,3 +69,5 @@ Bảng liệt kê đủ 48 bản vá Zen 2.0.38, gồm 47 bản vá bật mặc 
 | Ẩn trạng thái đã xem | Bật | ✓ | Tương đương | Thêm tùy chọn ẩn xác nhận đã xem tin nhắn. |
 | Ẩn tài khoản OA | Bật | ✓ | — | Tùy chỉnh hiển thị hội thoại OA trong tab Tin nhắn. |
 | Ẩn zBusiness và zStyle | Bật | — | — | Ẩn zBusiness và zStyle trong tab Cá nhân và thêm lối vào Pro Setting. |
+| Chặn quảng cáo Zalo Video | Bật | ✓ | — | Ẩn quảng cáo trong Zalo Video. |
+| Tắt thông báo @All | Có công tắc | ✓ | — | Áp dụng cho nhóm đã tắt thông báo. |
