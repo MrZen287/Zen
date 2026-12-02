@@ -79,8 +79,40 @@ public final class NezumiPrefs {
         }
     }
 
-    public static SharedPreferences of(Context context) {
-        return context.getSharedPreferences(NAME, Context.MODE_PRIVATE);
+    private static final String RESET_2037 = "defaults_reset_2037";
+
+    public static synchronized SharedPreferences of(Context context) {
+        SharedPreferences preferences = context.getSharedPreferences(NAME, Context.MODE_PRIVATE);
+        if (preferences.getBoolean(RESET_2037, false)) return preferences;
+        // Reset only switches. Keep tab assignments, recordings, and other saved data.
+        context.getSharedPreferences("zen_conversation_folders", Context.MODE_PRIVATE).edit()
+            .putBoolean("zen_conversation_tabs_enabled", false).commit();
+        context.getSharedPreferences("zeldris_patch_settings", Context.MODE_PRIVATE).edit()
+            .putBoolean("hide_discovery", false).putBoolean("hide_timeline", false)
+            .putBoolean("hide_contacts", false).putBoolean("keep_recalled_messages", false)
+            .putBoolean("amoled_theme", false).commit();
+        SharedPreferences.Editor reset = preferences.edit();
+        for (String key : new String[]{RICH_TEXT, STOCK_APPEARANCE, SOFT_BLUR,
+                LIQUID_GLASS_ENABLED, LIQUID_GLASS_NAV, LIQUID_GLASS_CHAT, LIQUID_GLASS_TABS,
+                LIQUID_GLASS_MESSAGES, LIQUID_GLASS_DROP, LIQUID_GLASS_DRAG, LIQUID_GLASS_PRESS,
+                HIDE_DISCOVERY, HIDE_ONLINE_STATUS, HIDE_TYPING, HIDE_READ_RECEIPTS,
+                SHOW_MARK_AS_READ_BUTTON, HIDE_DELIVERY_RECEIPTS, KEEP_RECALLED_MESSAGES,
+                AUTO_CALL_RECORDING, TRUE_BLACK_CALL_SCREEN, BUG_LOG_DETAILED, BUG_LOG_OFF,
+                "zen_swipe_conversation_tabs", "chat_avatar_comet", "chat_avatar_comet_list",
+                "avatar_gif"}) {
+            reset.putBoolean(key, false);
+        }
+        reset.putBoolean(RESET_2037, true).commit();
+        return preferences;
+    }
+
+    public static boolean nativeNavigation(Context context) {
+        return stockAppearance(context) || (!softBlur(context) && !bool(context, LIQUID_GLASS_ENABLED, false));
+    }
+
+    public static boolean nativeNavigation() {
+        return nativeNavigation(app.template.extension.zalo.shared.ZaloEnv.appContext(
+            app.template.extension.zalo.buglog.Patch.LIQUID_GLASS_NAVIGATION_BAR));
     }
 
     /** Reads a boolean option; a missing context means the option is treated as off. */

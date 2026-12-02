@@ -1,3 +1,7 @@
+## [2.0.37](https://github.com/MrZen287/zensetting-patches/releases/tag/v2.0.37) (2026-12-02)
+
+Khi cài mới hoặc nâng cấp lên 2.0.37, Zen đặt lại các công tắc về tắt một lần và dùng bố cục mặc định. Có thể bật từng mục trong Zen Setting. Các bản vá luôn hoạt động và không có công tắc vẫn được giữ.
+
 ## [2.0.36](https://github.com/MrZen287/zensetting-patches/releases/tag/v2.0.36) (2026-12-02)
 
 Sửa cách Zen Setting đọc màu tiêu đề. Nếu giao diện Zalo cung cấp ảnh nền thay cho tài nguyên màu, Zen dùng màu dự phòng. Hỗ trợ Zalo 26.11.01 trên Android ARM64.
