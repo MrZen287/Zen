@@ -23,7 +23,7 @@ Bảng liệt kê đủ 48 bản vá Zen 2.0.30, gồm 47 bản vá bật mặc 
 
 | Tính năng | Zen 2.0.30 | Nezumi | Zeldris | Mô tả trong Zen |
 | --- | --- | --- | --- | --- |
-| Màn chat kính lỏng | ✓ | — | — | Áp kính cho đầu chat, ô soạn và màn tìm kiếm. Bật Tin nhắn kính để hiện avatar, tên hồ sơ và nút tìm kiếm gọn trên màn Tin nhắn. Điều khiển trong Zen Setting → Liquid Glass. |
+| Màn chat kính lỏng | ✓ | — | — | Áp kính cho đầu chat, ô soạn và màn tìm kiếm. Điều khiển trong Zen Setting → Liquid Glass. |
 | Lưới liên hệ đã tìm | Bật | — | — | Hiển thị tối đa 20 liên hệ đã tìm trong lưới 5 cột và 4 hàng. |
 | Biểu tượng tìm kiếm lấp lánh | Bật | — | — | Đổi hiệu ứng kính lúp khi có tin nhắn ẩn. |
 | Bảng chọn cảm xúc | Bật | ✓ | ✓ | Mở rộng lựa chọn cảm xúc cho tin nhắn. |
@@ -45,7 +45,7 @@ Bảng liệt kê đủ 48 bản vá Zen 2.0.30, gồm 47 bản vá bật mặc 
 | Nền đen màn hình gọi | Bật | — | — | Thêm tùy chọn nền đen khi gọi ở chế độ tối. |
 | Sao lưu Drive qua microG | Bật | ✓ | Tương đương | Hỗ trợ đăng nhập và sao lưu Google Drive khi dùng microG. |
 | Tab hội thoại tùy chọn | Bật | — | — | Tạo tối đa 8 tab có màu và số tin chưa đọc, kéo thả để sắp xếp. |
-| Thanh điều hướng kính lỏng | Bật | ✓ | — | Biến thanh tab thành dock nổi, làm mờ nội dung cuộn phía sau. Có thể bật, tắt và tùy chỉnh trong Pro Setting. |
+| Thanh điều hướng kính lỏng | Bật | ✓ | — | Thêm dock nổi và đầu màn Tin nhắn với avatar, tên hồ sơ, nút tìm kiếm gọn. Có thể bật, tắt và tùy chỉnh trong Pro Setting. |
 | Thông báo tin nhắn người lạ | Bật | — | ✓ | Cho phép nhận thông báo khi người lạ nhắn tin. |
 | Tùy chỉnh bảo vệ trò chuyện | Bật | ✓ | — | Thêm tùy chọn điều chỉnh giới hạn bảo vệ trong hội thoại. |
 | Tùy chỉnh âm báo | Bật | ✓ | Tương đương | Đổi âm báo tin nhắn và nhạc chuông cuộc gọi. |
